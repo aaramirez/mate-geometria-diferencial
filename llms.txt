@@ -1,0 +1,11 @@
+# Geometría diferencial
+
+> Curvas y superficies con el cálculo: curvatura y torsión, el triedro de Frenet, las formas fundamentales, la aplicación de Gauss, el teorema egregio, las superficies regladas, las geodésicas, Gauss-Bonnet y una introducción a la geometría riemanniana.
+
+Curso visual e interactivo de Alexander A. Ramírez M., con licencia CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es). Sitio: https://aaramirez.github.io/mate-geometria-diferencial/
+
+Cada página tiene su versión en Markdown (el mismo nombre con .md). El curso entero en un solo archivo: https://aaramirez.github.io/mate-geometria-diferencial/curso-completo.md
+
+## Tabla de contenido
+
+- [Tabla de contenido](https://aaramirez.github.io/mate-geometria-diferencial/temario.md)
